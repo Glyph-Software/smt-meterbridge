@@ -40,6 +40,7 @@ on your house.
 - [Troubleshooting](#troubleshooting)
 - [Security and privacy](#security-and-privacy)
 - [Limitations](#limitations)
+- [License](#license)
 
 ---
 
@@ -351,6 +352,11 @@ Serial log: `idf.py -p /dev/cu.usbmodem* monitor`. The device also logs free hea
 - **Uncertified Matter device.** It uses test vendor/product IDs, so iOS shows an "uncertified
   accessory" prompt when pairing.
 - **Import only.** Solar export isn't reported.
+
+## License
+
+Copyright 2026 Glyph Software LLP. Licensed under the [Apache License, Version 2.0](LICENSE).
+See [NOTICE](NOTICE) for attributions.
 
 ---
 

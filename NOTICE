@@ -1,0 +1,8 @@
+Smart Meter Texas MeterBridge
+Copyright 2026 Glyph Software LLP
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It is built with ESP-IDF and esp-matter (Espressif Systems) and the Matter SDK
+(connectedhomeip, Project CHIP Authors), which are licensed under the Apache License,
+Version 2.0. These are downloaded at build time and are not part of this repository.
