@@ -1,0 +1,13 @@
+build/
+build-host/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+.cache/
+# Local secrets (copy the .example files). Never commit.
+main/config/smt_secrets.h
+main/config/wifi_secrets.h
+main/config/ota_secrets.h
+# Real Smart Meter Texas responses saved by tools/smt_probe.py (contain account data)
+tools/fixtures/live/

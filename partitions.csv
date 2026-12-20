@@ -1,0 +1,8 @@
+# 8 MB flash (ESP32-C6FH8). Two 3 MB app slots so web/Matter OTA can be added later.
+# Name,   Type, SubType, Offset,   Size
+nvs,      data, nvs,     0x10000,  0xC000
+otadata,  data, ota,     0x1C000,  0x2000
+phy_init, data, phy,     0x1E000,  0x1000
+ota_0,    app,  ota_0,   0x20000,  0x300000
+ota_1,    app,  ota_1,   0x320000, 0x300000
+fctry,    data, nvs,     0x620000, 0x6000
